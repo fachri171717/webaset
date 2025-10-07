@@ -1,0 +1,125 @@
+/* 🌈 LOGIN PAGE STYLE */
+.login-bg {
+  background: linear-gradient(135deg, #007bff, #00bcd4);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.login-box {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 40px 50px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  color: #fff;
+  animation: zoomIn 0.7s ease;
+}
+
+.login-box h2 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.subtitle {
+  font-size: 0.9em;
+  color: #e0e0e0;
+  margin-bottom: 25px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-bottom: 2px solid #fff;
+  background: transparent;
+  outline: none;
+  color: #fff;
+  font-size: 1em;
+  transition: 0.3s;
+}
+
+.input-group label {
+  position: absolute;
+  left: 0;
+  top: 12px;
+  color: #eee;
+  font-size: 0.9em;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.input-group input:focus ~ label,
+.input-group input:valid ~ label {
+  top: -10px;
+  color: #00eaff;
+  font-size: 0.8em;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #00bcd4, #007bff);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(0, 188, 212, 0.4);
+}
+.btn-login:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 188, 212, 0.7);
+}
+
+.error-msg {
+  background: rgba(255, 0, 0, 0.2);
+  padding: 10px;
+  border-radius: 8px;
+  color: #ffb3b3;
+  font-size: 0.9em;
+  margin-bottom: 15px;
+}
+
+.register-link {
+  margin-top: 20px;
+  color: #eee;
+  font-size: 0.9em;
+}
+.register-link a {
+  color: #00eaff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+/* ✨ Animations */
+@keyframes fade-in {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+.fade-in {
+  animation: fade-in 0.8s ease;
+}
+@keyframes zoomIn {
+  from {transform: scale(0.8); opacity: 0;}
+  to {transform: scale(1); opacity: 1;}
+}
